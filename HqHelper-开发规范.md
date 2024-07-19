@@ -1,7 +1,7 @@
 > [!IMPORTANT]  
-> 下述规范适用于此仓库的所有 `提交` 或 `拉取请求` 。换言之，所有要提交到主要分支的代码均须遵循。
+> 下述规范适用于此仓库的所有 `提交` 或 `拉取请求` 。
 >
-> Following specifications apply to all `commit` or `Pull Request`. In other words, all code to be submitted to the master branch must follow.
+> Following specifications apply to all `commit` or `Pull Request`.
 
 # Commit 规范：`Angular`
 
