@@ -12,6 +12,12 @@
 
 # 客户端开发指南
 
+如果没有对Electron构建代码做出修改，只是需要在客户端环境进行测试，还有一个更简单的方法：
+
+1. 在  `master` 或 `dev` 分支运行前端代码
+2. 打开生产环境的客户端，按 `Shift` + `Ctrl` + `I` 打开 DevTool
+3. 在控制台输入 `document.location.href = 'http://localhost:5173/#/'`
+
 ## 更新vue前端内容
 
 通过 `Pull Request` 或 `git merge ...`，合并最新版本的前端文件修改，然后重新构建即可。
