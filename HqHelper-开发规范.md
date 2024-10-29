@@ -1,7 +1,7 @@
 > [!IMPORTANT]  
-> 下述规范适用于此仓库的所有 `提交` 或 `拉取请求` 。
+> 下述规范适用于此仓库的所有提交。
 >
-> Following specifications apply to all `commit` or `Pull Request`.
+> Following specifications apply to all `commit`.
 
 # Commit 规范：`Angular`
 
@@ -18,7 +18,7 @@
 1. `feat`：增加新的特征
 2. `fix`：修复`bug`
 3. `build`：对构建系统或者外部依赖项进行了修改
-4. `ci`：对CI配置文件或脚本进行了修改
+4. `temp`：(村规) 在未发版前对同版本内之前的feat/fix提交进行优化/修复/调整
 5. `docs`：对文档进行了修改
 6. `pref`：提高性能的代码更改
 7. `refactor`：既不是修复`bug`也不是添加特征的代码重构
