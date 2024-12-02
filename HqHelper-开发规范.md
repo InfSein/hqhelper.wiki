@@ -3,6 +3,23 @@
 >
 > Following specifications apply to all `commit`.
 
+# Vue 文件规范
+
+1. 使用如下总体结构：
+```vue
+<script setup lang="ts">
+</script>
+
+<template>
+  <div />
+</template>
+
+<style scoped>
+</style>
+```
+2. 引用顺序: `引用vue-引用naiveui-引用图标-引用自定组件-引用其他`
+
+
 # Commit 规范：`Angular`
 
 ```
