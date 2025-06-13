@@ -30,7 +30,6 @@ HqHelper 遵循并采用 eslint 规范项目代码格式。在大多数场合，
    8. import '@/tools' 下的各个文件
 
 ## Commit 规范：`Angular`
-
 ```
 <type, 必填>: <subject，必填>
 // 空一行
@@ -39,8 +38,7 @@ HqHelper 遵循并采用 eslint 规范项目代码格式。在大多数场合，
 <footer，可省略>
 ```
 
-## `type` 列表
-
+### `type` 列表
 1. `feat`：增加新的特征
 2. `fix`：修复`bug`
 3. `build`：对构建系统或者外部依赖项进行了修改
